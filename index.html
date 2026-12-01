@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de productos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Ficha de productos</h1>
+    <form id="form-product">
+        <label for="photo">Elegí una imagen del Producto</label>
+        <input type="file" id="photo" name="image" accept="image/*" required>
+        <button type="submit" id="submit-button">Generar Ficha</button>
+    </form>
+    <p id="status"></p>
+    <section id="result" hidden>
+        <h2 id="result-product"></h2>
+        <img id="result-image" src="" alt="Imagen del producto">
+        <ul id="result-sheet"></ul>
+    </section>
+    <section id="history">
+        <h2>Historial de productos</h2>
+        <table class="history-table">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Imagen</th>
+                    <th>Ficha</th>
+                </tr>
+            </thead>
+            <tbody id="history-list"></tbody>
+        </table>
+    </section>
+    <footer>
+        <p>Proyecto de aprendizaje · Hecho por Tomás Millán · <span id="year"></span></p>
+        <nav>
+            <a href="https://tmlstudio.online" target="_blank" rel="noopener">TML Studio</a>
+            <a href="https://www.linkedin.com/in/tomasmillanlanhozo/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/tomasmillan" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:info@tmlstudio.online">Contacto</a>
+        </nav>
+    </footer>
+</body>
+</html>
